@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://CipheredPierce//github.io/sitemap.xml
+Sitemap: https://CipheredPierce.github.io/sitemap.xml
